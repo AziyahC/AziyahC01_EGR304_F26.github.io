@@ -1,11 +1,11 @@
 <center>
 <font size= "6">Aziyah Castellanoz Datasheet</font><br>
 as part of <br>
-<font size= "8"> Robots</font><br>
+<font size= "8"> Microphone Analog Sensor </font><br>
 for<br>
 <font size= "5"> Team 207 </font><br>
 
-**Submission: October , 30, 2026**
+**Submission: December , 7, 2026**
 </center>
 
 ## Introduction
@@ -48,4 +48,11 @@ For visitors and reviewers navigating this datasheet, the documentation is organ
 
 * [05 Power Budget](05-Power-Budget/Power-Budget.md): Breaks down power consumption, current draw across operating modes, and power supply efficiency.
 
+* [PCB Design](06-PCB-Design/PCB-Design.md): Documents the physical PCB layout, ECAD views, raw and soldered board photos, and manufacturing Gerber/ECAD files.
+
+* [Microcontroller Code](06-microcontroller-code/microcontroller-code.md): Presents the MPLAB X verification firmware, ADC sampling logic, and UART1 communication protocol.
+
+* [Hardware V2.0](07-Hardware-V2/Hardware-V2.md): Discusses proposed hardware and schematic improvements for a Version 2.0 revision based on bench testing and verification.
+
+* [Resources](08-Resources/Resources.md): Provides downloadable archives for the final MPLAB X code project and design files.
 For all the sections
